@@ -12,4 +12,4 @@ The central repository holds two main branches with an infinite lifetime:
 
 #  How to test ?
 
-Naemonboxis a debian software, so we need beta-testers. If you want to install and test the develop branch, please follow this procedure. 
+Naemonbox is a debian software, so we need beta-testers. If you want to install and test the develop branch, please follow this procedure. 
