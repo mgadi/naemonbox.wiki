@@ -14,4 +14,4 @@ Please [read this page](https://github.com/mgadi/naemonbox/wiki/How-to-contribut
 
 #  How to test ?
 
-Naemonbox is a debian software, so we need beta-testers. If you want to install and test the develop branch, please follow this procedure. 
+Naemonbox is a debian software, so we need beta-testers. If you want to install and test the develop branch, please [follow this procedure](https://github.com/mgadi/naemonbox/wiki/Install-and-test-Naemonbox-DEVELOP-version). 
