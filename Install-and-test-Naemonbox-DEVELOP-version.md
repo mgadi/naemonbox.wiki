@@ -1,4 +1,4 @@
-If you want to install and test the [Develop](https://github.com/mgadi/naemonbox/tree/Develop)branch
+If you want to install and test the [Develop](https://github.com/mgadi/naemonbox/tree/Develop) branch
 
 #  Download Naemonbox (develop branch)
 
